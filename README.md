@@ -31,6 +31,7 @@
 - [ChatGPT 订阅状态异常排查](troubleshooting/)
 - [ChatGPT 常见问题汇总](faq/)
 - [Codex 修复 Bug 怎么用？2026 从问题定位到测试验证完整实战](articles/codex-bug-fixing-guide.md)
+- [Codex Code Review 怎么用？2026 从代码检查到提交前审查完整教程](articles/codex-code-review-guide.md)
 
 ## Plus、Pro 和 Codex 有什么区别
 

@@ -1,37 +1,39 @@
-# 2026 ChatGPT Plus、Pro 与 Codex 中文指南｜充值、订阅、版本选择与使用教程
+# ChatGPT Plus / Pro 中文教程：订阅、微信付款、订单查询与 Codex
 
-> 最近更新时间：2026 年 8 月 16 日
+> 导航更新：2026 年 12 月 8 日。独立中文教程，不代表 OpenAI。地区、套餐与付款方式以各渠道的当前说明为准。
+
+第一次开通，先核对地区、账号和付款渠道；已经扣款，先查原订单，不要重复购买。下面按你现在遇到的问题找教程。
+
+## 订阅与充值教程
+
+| 你想做什么 | 从这里开始 |
+| --- | --- |
+| 第一次开通，没有海外信用卡 | [购买前核对地区、付款渠道与账号](articles/chatgpt-subscription-without-overseas-card.md) |
+| 想在手机上查看下单与查询流程 | [手机端操作与订单查询](https://github.com/ChatGpt-axf/chatgpt-mobile-recharge-guide) |
+| 想了解微信付款 | [第三方微信付款流程与常见问题](https://github.com/ChatGpt-axf/ChatGPT-WeChat-Recharge-Guide) |
+| 已付款，要查订单、收据或发票 | [按网页、苹果、安卓和第三方渠道查询](articles/chatgpt-payment-receipt-guide.md) |
+| 已付款，但账号还是 Free | [订阅状态排查](troubleshooting/subscription-status-check.md) |
+| 拿不准选 Plus 还是 Pro | [Plus 与 Pro 怎么选](articles/chatgpt-plus-vs-pro.md) |
 
 ## 项目简介
 
-一个持续更新的 **ChatGPT、Codex 中文开发者资料库**，整理实际使用过程中常见的教程、配置方法、版本选择和问题排查。
+这里也整理 Codex 入门、项目配置及开发实战。直接从下方对应主题开始。
 
 ## 📚 主要内容
 
-* 🚀 Codex 入门与使用教程
-* 💻 Codex CLI 与 AI 编程
-* 📝 AGENTS.md 配置与项目实践
-* 🔧 Bug 修复、代码审查与开发工作流
-* 🤖 ChatGPT Plus / Pro 版本选择
-* 📊 Codex 使用限制与额度说明
-* ❓ ChatGPT / Codex 常见问题与故障排查
-
-> 本项目以实际使用教程和开发经验为主，内容会持续更新。
+* ChatGPT 订阅前准备、付款与订单排查
+* Codex CLI、AGENTS.md、额度与开发工作流
 
 ---
 
 ## 🔥 推荐阅读
 
-- [Codex 是什么？2026 开发者入门与使用场景指南](articles/what-is-codex.md)
-- [Codex CLI 怎么用？2026 从安装到实际项目操作完整教程](articles/codex-cli-guide.md)
-- [AGENTS.md 怎么写？2026 Codex 项目配置与最佳实践](articles/agents-md-guide.md)
-- [ChatGPT Plus 和 Pro 怎么选](articles/chatgpt-plus-vs-pro.md)
-- [没有海外信用卡怎么订阅 ChatGPT？2026 Plus / Pro 国内使用与充值指南](articles/chatgpt-subscription-without-overseas-card.md)
-- [Codex 使用额度不够怎么办？2026 Usage Limit、Credits 与 Plus / Pro 指南](articles/codex-usage-limit-guide.md)
-- [ChatGPT 订阅状态异常排查](troubleshooting/)
-- [ChatGPT 常见问题汇总](faq/)
-- [Codex 修复 Bug 怎么用？2026 从问题定位到测试验证完整实战](articles/codex-bug-fixing-guide.md)
-- [Codex Code Review 怎么用？2026 从代码检查到提交前审查完整教程](articles/codex-code-review-guide.md)
+- [Codex 入门与使用场景](articles/what-is-codex.md)
+- [Codex CLI 上手](articles/codex-cli-guide.md)
+- [AGENTS.md 项目配置](articles/agents-md-guide.md)
+- [Codex 额度说明](articles/codex-usage-limit-guide.md)
+- [Codex 修复 Bug](articles/codex-bug-fixing-guide.md)
+- [Codex 代码审查](articles/codex-code-review-guide.md)
 
 ## Plus、Pro 和 Codex 有什么区别
 
@@ -61,25 +63,19 @@ ChatGPT Plus、Pro 和 Codex 并不是完全相同的产品概念。
 
 ## 国内用户有哪些订阅方式
 
-常见方式包括：
+先查看 [OpenAI 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries)。符合官方适用条件时，可在 ChatGPT 网页查看账号实际提供的付款方式；通过 iOS 或 Android 应用内购买的订阅，在对应商店管理。
 
 ### 方式一：官方支付页面
 
-适合有可用海外支付方式，并且熟悉账单地址和支付环境的用户。
+登录自己的 ChatGPT 账号，查看升级页面列出的支付选项。遇到卡片被拒，先参考 [官方付款排查](https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined)，不要连续重试。
 
 ### 方式二：苹果应用内订阅
 
-适合长期使用 iPhone、iPad，并且 Apple ID 订阅环境稳定的用户。
+如官方 App 显示可购买，先核对 ChatGPT 登录账号和付款用的 Apple 账号。续费、取消和收据在苹果渠道管理。
 
 ### 方式三：国内自助订阅服务
 
-适合不熟悉海外付款流程，希望使用国内支付方式完成订阅的用户。
-
-有使用需要，但不准备研究复杂订阅流程的用户，可以参考：
-
-[爱续费 ChatGPT 订阅服务](https://cwx.aixufei.com)
-
-提交前请认真核对套餐、账号信息、服务说明和售后规则。
+[查看第三方服务说明](https://cwxaichong.com/)。这是第三方商家，不是 OpenAI 的结算页面；第三方付款不会改变官方地区限制。购买前核对收款方和售后规则，不提供账号密码、验证码、Cookie 或会话令牌。已购买的订单仍应从[原付款渠道查询](articles/chatgpt-payment-receipt-guide.md)。
 
 <a id="套餐选择"></a>
 
@@ -153,8 +149,8 @@ ChatGPT Plus、Pro 和 Codex 并不是完全相同的产品概念。
 
 ## 更新记录
 
-- 2026-07：建立项目并发布第一版指南
-- 后续持续补充套餐选择、Codex 使用和问题排查内容
+- 2026-12：按使用场景重整教程入口，加入手机、微信与订单查询指南。
+- 2026-07：建立项目并发布第一版指南。
 
 ## 说明
 

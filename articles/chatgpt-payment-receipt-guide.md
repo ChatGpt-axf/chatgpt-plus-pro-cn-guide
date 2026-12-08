@@ -41,4 +41,7 @@
 
 **记住这个顺序：查原付款记录 → 核对原 ChatGPT 账号 → 确认会员状态 → 必要时联系原收款方。**
 
+
+如果问题是**自动扣款失败**，先看 [Plus / Pro 续费失败排查](../troubleshooting/chatgpt-renewal-payment-failed.md)。
+
 [返回教程目录](../README.md#订阅与充值教程)

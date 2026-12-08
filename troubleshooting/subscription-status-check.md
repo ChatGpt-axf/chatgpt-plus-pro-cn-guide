@@ -2,28 +2,17 @@
 ChatGPT 订阅状态检查方法
 # ChatGPT 订阅状态怎么检查？2026 Plus / Pro 已付款仍显示 Free 完整排查指南
 
-完成 ChatGPT Plus 或 Pro 订阅以后，有些用户会遇到这样的情况：
+**ChatGPT 已经扣款却仍显示 Free，先不要再买一次。** 先分清「现在登录的是哪个 ChatGPT 账号」和「这笔钱是在哪个渠道付的」，再照表排查。
 
-> 明明已经付款，ChatGPT 为什么还是显示 Free？
+| 你看到的情况 | 先做什么 |
+| --- | --- |
+| 电脑显示 Plus，手机却是 Free | 在两台设备的设置里核对账号邮箱。用购买时的登录方式，在显示 Free 的设备上退出后重新登录。 |
+| 银行显示待入账，或查不到成功订单 | 先到原付款渠道查本期账单。银行通知不能单独确认订阅已生效，不要急着再付。 |
+| App Store 显示订阅有效 | 确认是原 ChatGPT 账号后，在 iOS 的 ChatGPT App 打开「设置 → 账户 → 恢复购买」。 |
+| Google Play 显示订阅有效 | 在 Play 商店核对付款用的 Google 账号，再在 ChatGPT App 核对购买时登录的 ChatGPT 账号。 |
+| 第三方订单还在处理中 | 回原商家查询订单，保存订单号。商家订单与 ChatGPT 会员状态分开核对。 |
 
-或者：
-
-* Plus 突然不见了
-* Pro 没有显示
-* 手机已经扣款，但电脑还是 Free
-* App Store 显示订阅有效，ChatGPT 却没有同步
-* 网页端和手机端显示的方案不一致
-* 不确定自己到底有没有订阅成功
-* 不知道下次续费日期
-* 怀疑自己被重复扣费
-
-这类问题并不一定代表付款失败。
-
-很多时候真正的问题是：
-
-**登录账号、购买平台、订阅同步或者付款渠道没有对应上。**
-
-下面按照比较容易排查的顺序逐项检查。
+不知道去哪个页面查？看[订单与发票查询](../articles/chatgpt-payment-receipt-guide.md)。如果问题是自动扣款没成功，看[续费失败排查](chatgpt-renewal-payment-failed.md)。已确认付款且账号无误但仍显示 Free，参考 [OpenAI 官方排查](https://help.openai.com/en/articles/20001056-troubleshooting-chatgpt-subscription-access-and-account-changes)。
 
 ---
 

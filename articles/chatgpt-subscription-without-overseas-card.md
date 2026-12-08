@@ -1,24 +1,14 @@
 # 没有海外信用卡怎么订阅 ChatGPT？2026 Plus / Pro 国内使用与充值指南
 
-很多用户第一次准备升级 ChatGPT Plus 或 Pro 时，遇到的并不是“不会使用 ChatGPT”，而是：
+> 先核对 [OpenAI 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries)。本文讲的是符合适用条件时如何检查付款渠道，第三方服务不能改变官方地区限制。
 
-> **没有海外信用卡，ChatGPT 怎么订阅？**
+| 当前情况 | 建议先看 |
+| --- | --- |
+| 还没付款 | 核对登录账号、所在地区和升级页面列出的支付方式 |
+| 想用手机操作 | [手机端操作与订单查询](https://github.com/ChatGpt-axf/chatgpt-mobile-recharge-guide) |
+| 已经扣款、找不到记录 | [按原付款渠道查订单和发票](chatgpt-payment-receipt-guide.md) |
 
-尤其是国内用户，经常会搜索：
-
-* ChatGPT 充值
-* ChatGPT Plus 怎么充值
-* 没有海外信用卡怎么开 Plus
-* 国内怎么订阅 ChatGPT
-* ChatGPT Pro 怎么升级
-* Codex 怎么开通
-* ChatGPT 支持哪些付款方式
-
-其实在准备付款之前，更重要的是先搞清楚：
-
-**ChatGPT 订阅、付款渠道、账号以及 API 充值并不是一回事。**
-
-本文就从新手角度，把这些问题一次整理清楚。
+没有海外信用卡，不代表网页、应用商店和第三方渠道可以互换。先看实际收款方；续费、退款和收据都应找原付款渠道。
 
 ---
 
@@ -890,7 +880,7 @@ ChatGPT 一旦真正进入：
 
 可以参考：
 
-👉 [ChatGPT & Codex 订阅与升级说明](https://cwx.aixufei.com/)
+[查看第三方服务说明](https://cwxaichong.com/)。已在旧站下单的读者，请按原订单通知查询，不要把旧订单号填到新商家。
 
 建议先确认自己的账号状态和版本需求，再选择适合自己的升级方式。
 

@@ -12,6 +12,7 @@
 | 想在手机上查看下单与查询流程 | [手机端操作与订单查询](https://github.com/ChatGpt-axf/chatgpt-mobile-recharge-guide) |
 | 想了解微信付款 | [第三方微信付款流程与常见问题](https://github.com/ChatGpt-axf/ChatGPT-WeChat-Recharge-Guide) |
 | 已付款，要查订单、收据或发票 | [按网页、苹果、安卓和第三方渠道查询](articles/chatgpt-payment-receipt-guide.md) |
+| Plus / Pro 自动扣款失败 | [续费失败排查](troubleshooting/chatgpt-renewal-payment-failed.md) |
 | 已付款，但账号还是 Free | [订阅状态排查](troubleshooting/subscription-status-check.md) |
 | 拿不准选 Plus 还是 Pro | [Plus 与 Pro 怎么选](articles/chatgpt-plus-vs-pro.md) |
 

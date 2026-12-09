@@ -858,7 +858,7 @@ Commit
 
 如果你正在了解 **ChatGPT / Codex 的版本选择、充值、订阅与升级方式**，可以参考：
 
-👉 [ChatGPT & Codex 版本与订阅说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本与订阅说明](https://cwxaichong.com/)
 
 技术使用方面则建议优先熟悉 Codex 的项目工作流，而不是一开始只关注版本差异。
 

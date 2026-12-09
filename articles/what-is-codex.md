@@ -497,7 +497,7 @@ Codex 更适合成为开发流程中的助手，而不是完全跳过开发者�
 
 如果你目前正在了解 **ChatGPT / Codex 的版本选择、充值、订阅或升级方式**，可以参考：
 
-👉 [ChatGPT & Codex 订阅与升级说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 订阅与升级说明](https://cwxaichong.com/)
 
 本文主体仍以 Codex 开发与实际使用教程为主。
 

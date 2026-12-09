@@ -945,7 +945,7 @@ OpenAI 当前也建议，当 Codex 反复犯同一种错误、反复收到同类
 
 如果你正在了解 **ChatGPT / Codex 版本选择、充值、订阅与升级方式**，可以参考：
 
-👉 [ChatGPT & Codex 版本与订阅说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本与订阅说明](https://cwxaichong.com/)
 
 技术使用方面，建议先建立稳定的项目规则，再逐步扩大 AI Agent 能够处理的任务范围。
 

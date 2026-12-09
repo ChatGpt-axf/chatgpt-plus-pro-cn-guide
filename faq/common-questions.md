@@ -828,7 +828,7 @@ Google Play订阅
 
 可以参考：
 
-👉 [ChatGPT & Codex 版本、订阅与升级说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本、订阅与升级说明](https://cwxaichong.com/)
 
 建议先确定自己的版本需求和账号状态，再选择具体订阅方式。
 

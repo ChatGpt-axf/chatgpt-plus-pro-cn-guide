@@ -1137,7 +1137,7 @@ Pro
 
 可以参考：
 
-👉 [ChatGPT & Codex 版本、订阅与升级说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本、订阅与升级说明](https://cwxaichong.com/)
 
 建议先观察自己一段时间的真实 Codex 使用量，再决定是增加 Credits，还是调整 Plus / Pro 方案。
 

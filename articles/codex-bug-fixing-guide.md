@@ -1198,7 +1198,7 @@ AI 说修好了
 
 如果正在了解 **ChatGPT / Codex 版本选择、充值、订阅与升级方式**，可以参考：
 
-👉 [ChatGPT & Codex 版本与订阅说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本与订阅说明](https://cwxaichong.com/)
 
 如果只是刚开始学习 Codex，建议优先熟悉：
 

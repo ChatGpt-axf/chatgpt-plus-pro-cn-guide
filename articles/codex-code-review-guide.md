@@ -1128,7 +1128,7 @@ OpenAI 当前提供的 Codex Security 可以对连接的 GitHub 仓库构建威�
 
 如果正在了解 **ChatGPT / Codex 版本选择、充值、订阅与升级方式**，可以参考：
 
-👉 [ChatGPT & Codex 版本与订阅说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本与订阅说明](https://cwxaichong.com/)
 
 技术层面建议先建立：
 

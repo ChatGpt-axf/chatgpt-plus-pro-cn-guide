@@ -958,7 +958,7 @@ ChatGPT方案
 
 可以参考：
 
-👉 [ChatGPT & Codex 版本、订阅与升级说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本、订阅与升级说明](https://cwxaichong.com/)
 
 建议先确认账号和当前订阅状态，再进行续费或版本调整，避免重复付款。
 

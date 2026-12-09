@@ -890,7 +890,7 @@ Pro
 
 可以参考：
 
-👉 [ChatGPT & Codex 版本与订阅说明](https://cwx.aixufei.com/)
+👉 [ChatGPT & Codex 版本与订阅说明](https://cwxaichong.com/)
 
 建议先根据实际使用量确定版本，再考虑具体升级方式。
 

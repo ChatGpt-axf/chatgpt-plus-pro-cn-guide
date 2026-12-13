@@ -8,7 +8,7 @@ ChatGPT 订阅状态检查方法
 | --- | --- |
 | 电脑显示 Plus，手机却是 Free | 在两台设备的设置里核对账号邮箱。用购买时的登录方式，在显示 Free 的设备上退出后重新登录。 |
 | 银行显示待入账，或查不到成功订单 | 先到原付款渠道查本期账单。银行通知不能单独确认订阅已生效，不要急着再付。 |
-| App Store 显示订阅有效 | 确认是原 ChatGPT 账号后，在 iOS 的 ChatGPT App 打开「设置 → 账户 → 恢复购买」。 |
+| App Store 显示订阅有效 | 用原付款的 Apple 账号和购买时的 ChatGPT 账号，在 iOS 的 ChatGPT App 打开「设置 → 账户 → 恢复购买」。 |
 | Google Play 显示订阅有效 | 在 Play 商店核对付款用的 Google 账号，再在 ChatGPT App 核对购买时登录的 ChatGPT 账号。 |
 | 第三方订单还在处理中 | 回原商家查询订单，保存订单号。商家订单与 ChatGPT 会员状态分开核对。 |
 
@@ -140,6 +140,8 @@ Microsoft 登录
 
 然后回忆购买 Plus / Pro 时使用的到底是哪一个账号。
 
+如果注册时选了 Apple 的「隐藏我的电子邮件」，且 ChatGPT 仍绑定 Apple 的转发邮箱，请用当时的 Apple 账号选择「通过 Apple 登录」。商店收据上的邮箱和 ChatGPT 显示的邮箱不一定相同。[查看 OpenAI 登录说明](https://help.openai.com/en/articles/4936824-changing-your-account-sign-in-method)。
+
 ---
 
 ## 六、一个很常见的错误
@@ -188,7 +190,7 @@ Apple App Store
 
 管理。
 
-如果 Apple 已经显示订阅成功，但 ChatGPT 没有同步，可以在 ChatGPT App 中尝试：
+如果 App Store 显示订阅有效，但 ChatGPT 没有显示会员，请先核对原付款的 Apple 账号和原 ChatGPT 账号，再在 iOS 的 ChatGPT App 中尝试：
 
 ```text
 Settings
@@ -226,7 +228,7 @@ ChatGPT 显示 Free
 
 但需要注意：
 
-> 如果你的订阅是在网页购买的，就应该通过 ChatGPT 网页管理，而不是依赖 Apple 的 Restore purchases。
+> 网页、Google Play 和第三方商家订单不走这个入口，请回各自的原付款渠道查单。
 
 ---
 
@@ -404,7 +406,7 @@ Apple ID A
 重新登录
 ```
 
-移动端通过 App Store 购买的用户还可以尝试：
+如果是 App Store 购买，再核对原付款的 Apple 账号，然后尝试：
 
 ```text
 Restore purchases
@@ -693,19 +695,7 @@ Billing记录
 
 ## 二十三、联系 OpenAI 支持前准备什么？
 
-如果是：
-
-```text
-已经付款
-+
-正确账号
-+
-恢复购买
-+
-重新登录
-```
-
-以后仍然没有显示订阅，可以联系官方支持。
+确认官方渠道的订单已付款，也登录了购买时的 ChatGPT 账号，但订阅仍不显示，可以联系 OpenAI 支持。只有 App Store 订单才需要先按上文尝试「恢复购买」。如果是第三方订单，请先带着订单号联系原商家，不要重新下单。
 
 建议提前准备：
 
@@ -789,25 +779,9 @@ ChatGPT 仍然显示 Plus
 
 ## 二十六、Plus 突然变 Free 应该怎么排查？
 
-建议按照这个顺序：
-
-```text
-Plus 突然消失
-↓
-检查当前登录账号
-↓
-确认购买平台
-↓
-检查 Billing / App Store / Google Play
-↓
-重新登录
-↓
-移动端尝试 Restore purchases
-↓
-仍然异常
-↓
-联系官方支持
-```
+1. 核对当前登录的 ChatGPT 账号是不是购买时用的那个。若另一台设备仍显示付费版，先查看那台设备上的账号，再重新登录出问题的设备。
+2. 从原付款渠道核对本期订单：网页查 ChatGPT 账单，Google Play 查原 Google 账号下的订阅，App Store 查原 Apple 账号下的订阅，第三方订单找原商家。
+3. 只有 App Store 买的订阅，在确认原 Apple 账号和原 ChatGPT 账号都正确后，才在 iOS 的 ChatGPT App 里试「恢复购买」。如果订单有效但会员仍不显示，按原渠道处理；官方渠道可参考 [OpenAI 官方排查](https://help.openai.com/en/articles/20001056-troubleshooting-chatgpt-subscription-access-and-account-changes)。
 
 不要一看到 Free 就立即重新买一遍。
 
@@ -948,19 +922,9 @@ ChatGPT方案
 
 ## 三十一、ChatGPT Plus / Pro 充值与订阅说明
 
-如果你还在了解：
+**已经付款：** 先看[订单与付款凭证查询](../articles/chatgpt-payment-receipt-guide.md)，用原渠道、原账号和原订单查进度，不要另下单。旧订单仍按原订单通知查。
 
-* ChatGPT Plus 国内充值
-* ChatGPT Pro 升级
-* ChatGPT 订阅状态
-* 没有海外信用卡怎么订阅
-* Codex 版本选择
-
-可以参考：
-
-👉 [ChatGPT & Codex 版本、订阅与升级说明](https://cwxaichong.com/)
-
-建议先确认账号和当前订阅状态，再进行续费或版本调整，避免重复付款。
+**还没下单：** 可以[查看第三方充值服务](https://cwxaichong.com/)（非 OpenAI 官方结账页）。先核对套餐、周期、总价和售后说明，再决定是否购买。
 
 ---
 
@@ -968,27 +932,7 @@ ChatGPT方案
 
 ChatGPT 已付款但仍然显示 Free 时，不要第一时间再次付款。
 
-正确的排查顺序应该是：
-
-```text
-检查当前账号
-↓
-确认购买平台
-↓
-查看 Billing / App Store / Google Play
-↓
-检查付款记录
-↓
-重新登录
-↓
-恢复购买
-↓
-检查是否重复订阅
-↓
-仍然异常
-↓
-联系官方支持
-```
+先核对原 ChatGPT 账号，再回原付款渠道查订单。App Store 订单用原 Apple 账号及原 ChatGPT 账号尝试「恢复购买」；网页和 Google Play 查各自账单；第三方订单联系原商家。订单没核清之前，不要另开一份订阅。
 
 其中最常见的问题其实是：
 

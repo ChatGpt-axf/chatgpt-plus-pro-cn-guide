@@ -1,6 +1,6 @@
 # ChatGPT Plus / Pro 中文教程：订阅、微信付款、订单查询与 Codex
 
-> 导航更新：2026 年 12 月 8 日。独立中文教程，不代表 OpenAI。地区、套餐与付款方式以各渠道的当前说明为准。
+> 导航更新：2026 年 12 月 23 日。独立中文教程，不代表 OpenAI。地区、套餐与付款方式以各渠道的当前说明为准。
 
 第一次开通，先核对地区、账号和付款渠道；已经扣款，先查原订单，不要重复购买。下面按你现在遇到的问题找教程。
 
@@ -15,6 +15,8 @@
 | Plus / Pro 自动扣款失败 | [续费失败排查](troubleshooting/chatgpt-renewal-payment-failed.md) |
 | 已付款，但账号还是 Free | [订阅状态排查](troubleshooting/subscription-status-check.md) |
 | 拿不准选 Plus 还是 Pro | [Plus 与 Pro 怎么选](articles/chatgpt-plus-vs-pro.md) |
+| 免费试用结账显示原价 | [Plus 优惠资格、结账和续费核对](articles/chatgpt-plus-trial-checkout-price.md) |
+| 发现两笔会员扣款 | [重复扣款怎么查](articles/chatgpt-duplicate-charge-check.md) |
 
 ## 项目简介
 
@@ -33,6 +35,9 @@
 - [Codex CLI 上手](articles/codex-cli-guide.md)
 - [AGENTS.md 项目配置](articles/agents-md-guide.md)
 - [Codex 额度说明](articles/codex-usage-limit-guide.md)
+- [Codex 周额度与重置规则](articles/codex-weekly-limit-reset.md)
+- [Pro 降档后周额度显示 0%](articles/chatgpt-pro-downgrade-weekly-usage-zero.md)
+- [关闭自动补购后点数仍减少](articles/codex-auto-reload-credits-history.md)
 - [Codex 修复 Bug](articles/codex-bug-fixing-guide.md)
 - [Codex 代码审查](articles/codex-code-review-guide.md)
 
